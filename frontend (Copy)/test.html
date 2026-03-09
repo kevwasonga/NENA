@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NenaSpace - Test</title>
+  <style>
+    body { 
+      background: #2f3a44; 
+      color: white; 
+      font-family: sans-serif;
+      padding: 20px;
+    }
+    .test { color: #73beb0; }
+  </style>
+</head>
+<body>
+  <h1>NenaSpace Test Page</h1>
+  <p class="test">If you see this, HTML/CSS is working!</p>
+  <div id="root">Root div empty</div>
+  <script>
+    console.log('JavaScript is running!');
+    document.getElementById('root').innerHTML = '<p style="color: #73beb0;">JavaScript executed successfully!</p>';
+  </script>
+</body>
+</html>
